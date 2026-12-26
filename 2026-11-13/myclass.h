@@ -5,7 +5,7 @@
 class x;
 class y{
 	public:
-		inline void g(x* t)；
+		inline void g(x* t);
 };
 class x{
 	private:
