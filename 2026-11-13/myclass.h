@@ -5,9 +5,7 @@
 class x;
 class y{
 	public:
-		inline void g(x* t){
-			(*t).i+=1;
-		}
+		inline void g(x* t)；
 };
 class x{
 	private:
@@ -22,13 +20,16 @@ class x{
 		}
 	
 };
+inline void y::g(x* t){
+	(*t).i+=1;
+}
 class z{
 	public:
 		inline void f(x* t){
 			(*t).i+=5;
 		}
 };
-inline void h(*x t){
+inline void h(x* t){
 	(*t).i+=10;
 }
 
