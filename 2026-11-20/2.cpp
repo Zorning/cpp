@@ -2,7 +2,7 @@
 using namespace std;
 //占用了内存但没有释放，建议直接return 5 
 int fn1(){
-returnn 5; 
+return 5; 
 //int *p=new int(5);
 //return *p;
 
